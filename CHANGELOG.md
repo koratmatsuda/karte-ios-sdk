@@ -1250,3 +1250,5 @@ iOS16上で接客内の動画再生時に接客が閉じてしまう問題に対
 
 ### Utilities 2.0.0
 初回リリース
+
+- chore: add changelog entry for workflow probe (i16024)
